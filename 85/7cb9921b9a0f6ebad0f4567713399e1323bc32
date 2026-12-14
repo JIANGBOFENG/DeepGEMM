@@ -1,0 +1,20 @@
+csrc/jit_kernels/impls/sm90_bf16_mega_gate.hpp
+  h_cbea046f6691b2 38-71
+scripts/bench_sm90_megagate.py
+  h_cbea046f6691b2 145-146,199-200,366-367,380-381,464-465,471-472,490-491,549-550,566-567
+tests/test_sm90_mega_gate.py
+  h_cbea046f6691b2 48-51
+tests/test_sm90_mega_gate_pre_dispatch.py
+  h_cbea046f6691b2 13,221-258,266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "857cb9921b9a0f6ebad0f4567713399e1323bc32",
+  "prompts": {},
+  "humans": {
+    "h_cbea046f6691b2": {
+      "author": "砚峰 <jiangbofeng.jbf@ant-intl.com>"
+    }
+  }
+}
