@@ -1,0 +1,22 @@
+scripts/bench_sm90_megamhc.py
+  s_52bbda50f9e977::t_bcb16c2ff1e8c8 1-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1d310dcb9f993b0427cac630949191b6330f5a41",
+  "prompts": {},
+  "sessions": {
+    "s_52bbda50f9e977": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263ff-d68d-78f3-8235-422f35d054ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "砚峰 <jiangbofeng.jbf@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bcb16c2ff1e8c8": 12
+  }
+}
